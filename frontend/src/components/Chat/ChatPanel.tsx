@@ -226,7 +226,7 @@ export default function ChatPanel() {
           <Sparkles className="w-5 h-5 text-blue-400" />
           <h1 className="text-sm font-semibold text-slate-200">DC Investments Agent</h1>
           <span className="text-xs text-slate-600 hidden sm:inline">|</span>
-          <span className="text-xs text-slate-500 hidden sm:inline">Powered by AWS Bedrock Agents</span>
+          <span className="text-xs text-slate-500 hidden sm:inline">Powered by Amazon Bedrock AgentCore</span>
         </div>
         <div className="flex items-center gap-2">
           <span className="text-xs text-slate-600 font-mono">{sessionId}</span>
